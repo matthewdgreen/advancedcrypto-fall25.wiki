@@ -5,7 +5,7 @@ This is an advanced seminar class focused on topics that are of current interest
 
 See the following course resources.
 
-* [Syllabus]
-* [Course policies]
-* [Paper list]
-* [Projects]
+* [[Syllabus]]
+* [[Course policies]]
+* [[Paper list]]
+* [[Projects]]
