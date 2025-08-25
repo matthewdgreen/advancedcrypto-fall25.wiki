@@ -19,7 +19,7 @@ The purpose of this advanced research seminar is to explore the ways that crypto
 
 ### Syllabus
 
-A full list of weekly [papers](papers) and topics [can be found here](Class schedule). 
+A full list of weekly [papers](papers) and topics [can be found here](Schedule). 
 
 ### Project due dates
 
