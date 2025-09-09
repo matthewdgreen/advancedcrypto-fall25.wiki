@@ -52,3 +52,4 @@
 # Censorship resistance
 
   * [CenPush: Blocking-Resistant Communication for Censorship Circumvention Using Push Notification](https://petsymposium.org/popets/2025/popets-2025-0153.pdf)
+  * [Amigo: Secure Group Mesh Messaging in Realistic Protest Settings](https://eprint.iacr.org/2024/1872)
